@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  background: #f2f4f7;
+  color: #1d2733;
+}
+
+.app {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 8px;
+}
+
+input[type="text"] {
+  flex: 1;
+  min-width: 0; /* lets the input shrink on small screens */
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #b8c2cc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  color: #ffffff;
+  background: #1f6feb;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.form-error,
+.error {
+  color: #b42318;
+}
+
+.form-error {
+  min-height: 1.5em; /* keeps the page from jumping */
+  margin: 4px 0;
+}
+
+.count {
+  font-weight: 600;
+}
+
+.todo-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid #e3e8ee;
+}
+
+.todo-item label {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.todo-item input {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+}
+
+.todo-item span {
+  min-width: 0;
+  overflow-wrap: anywhere; /* breaks very long words */
+}
+
+.completed span {
+  color: #6b7785;
+  text-decoration: line-through;
+}
+
+.delete-button {
+  padding: 6px 10px;
+  background: #b42318;
+}
